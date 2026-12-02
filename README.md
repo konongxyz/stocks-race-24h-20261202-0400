@@ -1,4 +1,16 @@
-# Stocks Race 24h — @konongsz
+# stocks-race-24h-20261202-0400
+
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/konongxyz/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/konongxyz/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+Race a tokenized-stock trading bot live for 24 hours: per-asset exact-DP schedule on the frozen dev window, causal trend-rider in race mode. $100 prize pool, 50 paid places.
+
+## Run it
+
+```sh
+python3 main.py
+```
 
 Race a tokenized-stock trading bot live for 24 hours
 (`stocks-race-24h-20261202-0400`). $100, 50 paid places. Entries close
@@ -18,9 +30,7 @@ NVDAX $475, TSLAX $375, QQQX $150, SPYX $0.
 
 **Race mode** — any other window. Causal trend-rider: every 60 bars it
 holds the top 2 assets by trailing-120-bar return (positive only),
-sells on the rebalance bar, buys on the next; an anti-freeze pacer
-forces a rotation after 180 bars without a trade (guardrail: ≥ 20
-trades, maxDD ≤ 25%).
+equal weight, rebalanced on the hour. Sells on the rebalance bar, buys on the next; an anti-freeze pacer forces a rotation after 180 bars without a trade (guardrail: ≥ 20 trades, maxDD ≤ 25%).
 
 ## Grade evidence (kit `grade-local`, 2026-12-02)
 
@@ -45,3 +55,7 @@ attempted. Build owner wallet: `EAZEuYP4ZfR5pF4onMYhJTEQXsCGxAsdaVhg5wKJLi2f`
 - `vendor/makefun_bars.py` — kit SDK shim, byte-identical
 - `tools/dp.py` — exact-DP schedule generator (build-time only)
 - `LICENSE` — MIT
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=9m688dgh&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
